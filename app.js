@@ -1616,6 +1616,27 @@
     html += '    <p class="text-sm text-[#5a5248] mt-1 max-w-3xl">Nenhum fato sem fonte: consulte todas as referências bibliográficas e arquivísticas do projeto, a lista transparente de hipóteses pendentes de verificação em fonte primária e o validador de schema do acervo.</p>';
     html += '  </div>';
 
+    // Atualidades: pesquisas recentes
+    if ((EXTRAS.atualidades || []).length) {
+      html += '  <div class="mt-8">';
+      html += '    <span class="text-xs font-bold uppercase tracking-wider text-[#a86f25]">Atualidades</span>';
+      html += '    <h2 class="font-serif-museu text-2xl font-bold text-[#1d3b53] mt-1">Pesquisas recentes sobre a Lapa e o Médio São Francisco</h2>';
+      html += '    <p class="text-sm text-[#5a5248] mt-1 max-w-3xl">Artigos acadêmicos publicados recentemente que dialogam com as salas do museu. Os resumos são nossos; leia o texto completo na fonte.</p>';
+      html += '    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">';
+      (EXTRAS.atualidades || []).forEach(function (n) {
+        html += '      <div class="surface-card bg-[#faf6ee] border border-[#dccdb4] rounded-lg p-5">';
+        html += '        <span class="inline-block px-2 py-0.5 rounded bg-[#fdf1df] text-[#8a5a17] text-[11px] font-bold">' + esc(n.data) + '</span>';
+        html += '        <h3 class="font-serif-museu text-lg font-bold text-[#1d3b53] mt-2">' + esc(n.titulo) + '</h3>';
+        html += '        <div class="text-xs font-semibold text-[#a86f25] mt-0.5">' + esc(n.autores) + ' · ' + esc(n.revista) + '</div>';
+        html += '        <p class="text-xs text-[#2b2620] mt-2 leading-relaxed">' + esc(n.resumo) + '</p>';
+        html += '        <p class="text-xs text-[#17593b] mt-2"><strong>Para o museu:</strong> ' + esc(n.paraOMuseu) + '</p>';
+        html += '        <a class="inline-block mt-2 text-xs font-semibold text-[#14466e] underline break-all" href="' + esc(n.link) + '" target="_blank" rel="noopener">Ler o artigo</a>';
+        html += '      </div>';
+      });
+      html += '    </div>';
+      html += '  </div>';
+    }
+
     // Estante Editorial do Museu
     html += '  <div class="mt-8">';
     html += '    <h2 class="font-serif-museu text-2xl font-bold text-[#1d3b53]">Edições Anotadas e Transcrições Preparadas pelo Museu</h2>';

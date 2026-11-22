@@ -3954,5 +3954,43 @@ window.MUSEU_EXTRAS = {
       "icone": "🏺",
       "papel": "Acordos de empréstimo e guarda dos fósseis da Serra do Ramalho e Carinhanha (tigre-dentes-de-sabre), acervo arqueológico do rio Corrente, fotos da Fiocruz (1912/1946) e licenciamento de Gautherot e Verger."
     }
+  ],
+  "atualidades": [
+    {
+      "data": "novembro de 2026",
+      "titulo": "“Ser”, “fazer” e “mostrar fazer” na Caretagem de Bom Jesus da Lapa (BA)",
+      "autores": "Amanda Jardim e Raphael Rodrigues",
+      "revista": "Revista de Antropologia da UFSCar, v. 17, n. 2",
+      "resumo": "Ensaio fotográfico e etnográfico sobre a Caretagem, o folguedo dos caretas mascarados na Festa do Divino Espírito Santo da Lapa. Tradicionalmente protagonizada por homens negros, a brincadeira hoje mostra a presença crescente de mulheres e crianças; o anonimato das máscaras suspende, por um momento, as normas do cotidiano.",
+      "paraOMuseu": "Festas, folguedos e a cultura negra do Médio São Francisco (sala do folclore).",
+      "link": "https://doi.org/10.14244/rau.v17i2.539"
+    },
+    {
+      "data": "outubro de 2026",
+      "titulo": "Cartas de devotos do Bom Jesus da Lapa",
+      "autores": "Elvina Perpétua Ramos Almeida e Isabel Cristina Alves da Silva Frade",
+      "revista": "Revista Brasileira de Alfabetização",
+      "resumo": "Resultado da tese “Letramentos em escritas de fé: as cartas dos devotos de Bom Jesus da Lapa”. A pesquisa de campo, feita no Santuário, analisa as cartas que os romeiros escrevem ao Bom Jesus como uma prática de escrita ligada à fé e à vida coletiva.",
+      "paraOMuseu": "A voz escrita dos romeiros: sala dos milagres e romaria (Sala 10).",
+      "link": "https://doi.org/10.47249/rba20261092"
+    },
+    {
+      "data": "2026",
+      "titulo": "A fé move a economia: considerações sobre turismos em Bom Jesus da Lapa (BA)",
+      "autores": "Lorena Miranda",
+      "revista": "Confins (revista franco-brasileira de geografia)",
+      "resumo": "Reflexão sobre o turismo religioso e o turismo geoespeleológico (das cavernas) em Bom Jesus da Lapa, a “Capital Baiana da Fé”, e o seu peso na economia da cidade.",
+      "paraOMuseu": "Turismo, permanência do visitante e impacto econômico do museu.",
+      "link": "https://doi.org/10.4000/15ziu"
+    },
+    {
+      "data": "agosto de 2025",
+      "titulo": "Amenização da alta temperatura e baixa umidade: produto de extensão aplicado na romaria de Bom Jesus da Lapa – BA",
+      "autores": "André Issao Sato, Vinicius Neves Macedo e Iug Lopes",
+      "revista": "Caderno Pedagógico, v. 22, n. 10",
+      "resumo": "Projeto de extensão que construiu, com a comunidade, um sistema de aspersores para aliviar o calor dos romeiros: até 5 °C a menos e até 13% a mais de umidade do ar nos locais de maior sol.",
+      "paraOMuseu": "Ciência aplicada à romaria e cuidado com o romeiro.",
+      "link": "https://doi.org/10.54033/cadpedv22n10-224"
+    }
   ]
 };
