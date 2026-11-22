@@ -518,9 +518,9 @@
     html += '    <div class="mt-8 pt-6 border-t border-[#dccdb4] grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">';
     html += '      <div class="lg:col-span-1">';
     html += '        <h3 class="font-serif-museu text-xl font-bold text-[#1d3b53]">Documentos Oficiais e Folheto Popular</h3>';
-    html += '        <p class="text-xs text-[#2b2620] mt-2 leading-relaxed">Baixe o Projeto Conceitual revisado (56 páginas) e o caderno de Cartas Institucionais (18 páginas) para apresentação à Prefeitura, Santuário, universidades e órgãos de fomento.</p>';
+    html += '        <p class="text-xs text-[#2b2620] mt-2 leading-relaxed">Baixe o Dossiê de Pesquisa atualizado (159 páginas, com todo o conteúdo do site e as fontes) e o caderno de Cartas Institucionais (18 páginas) para apresentação à Prefeitura, Santuário, universidades e órgãos de fomento.</p>';
     html += '        <div class="mt-4 flex flex-col gap-2">';
-    html += '          <a href="Museu_do_Rio_Sao_Francisco_Projeto_Conceitual.pdf" target="_blank" class="px-4 py-2.5 rounded bg-[#1d3b53] text-white text-xs font-bold text-center hover:bg-[#a86f25] transition">📄 Baixar Projeto Conceitual Revisado (56 p. PDF)</a>';
+    html += '          <a href="Dossie_Pesquisa_Museu_Medio_Sao_Francisco.pdf" target="_blank" class="px-4 py-2.5 rounded bg-[#1d3b53] text-white text-xs font-bold text-center hover:bg-[#a86f25] transition">📄 Baixar Dossiê de Pesquisa (159 p. PDF)</a>';
     html += '          <a href="Cartas_Institucionais_Museu_Medio_Sao_Francisco.pdf" target="_blank" class="px-4 py-2.5 rounded bg-[#a86f25] text-white text-xs font-bold text-center hover:bg-[#835418] transition">✉️ Baixar Cartas Institucionais (18 p. PDF)</a>';
     html += '        </div>';
     html += '      </div>';
