@@ -536,15 +536,39 @@
   // ========================================================================
   // View 2: SALAS TEMÁTICAS (1 a 19) — Regra 5 e 7
   // ========================================================================
+  var CAPAS_SALAS = {"1": {"img": "assets/img/66-gabriel-carneiro-paredao-morro-da-lapa-rio.jpg", "pos": "40%", "cred": "Gabriel Neves Carneiro, Paredão do morro do Bom Jesus da Lapa visto do rio São Francisco. Fotografia do autor, cedida ao Museu do Médio São Francisco."}, "2": {"img": "assets/img/59-heinzmann-martius-lagoa-das-aves-sao-francisco.jpg", "pos": "55%", "cred": "Heinzmann sobre desenho de Martius, Lagoa das Aves no rio São Francisco, c. 1830. Pinacoteca do Estado de São Paulo, via Wikimedia Commons. Domínio público."}, "3": {"img": "assets/img/03-gruna-boca-da-lapa.jpg", "pos": "45%", "cred": "Campos-Filho et al., Entrada da Gruna Boca da Lapa (Feira da Mata, BA), 2022. Subterranean Biology. CC BY 4.0."}, "4": {"img": "", "pos": "", "cred": ""}, "5": {"img": "assets/img/63-hondius-1630-interior-brasil.jpg", "pos": "50%", "cred": "Hendrik Hondius, Accuratissima Brasiliae Tabula, Amsterdã, 1630. BN Brasil / Library of Congress. Domínio público."}, "6": {"img": "assets/img/35-rugendas-1835-tropa-carro-de-boi.jpg", "pos": "60%", "cred": "J. M. Rugendas, Tropa e carro de boi perto de São João del-Rei (MG), Voyage pittoresque dans le Brésil, 1835. Domínio público."}, "7": {"img": "assets/img/06-vapor-sao-salvador-1868.jpg", "pos": "78%", "cred": "Augusto Riedel, Vapor S. Salvador, 1868. Biblioteca Nacional / Library of Congress. Domínio público."}, "8": {"img": "assets/img/11-lapa-gravura-wells-1886.jpg", "pos": "50%", "cred": "James W. Wells, Bom Jesus da Lapa, 1886 (viagem de 1875). Internet Archive. Domínio público."}, "9": {"img": "assets/img/27-lutz-1912-vista-de-cima-ruas-rio.jpg", "pos": "50%", "cred": "Expedição Adolpho Lutz e Astrogildo Machado (IOC), Vista da Lapa tirada do morro, 8 maio 1912. Casa de Oswaldo Cruz / Fiocruz. Domínio público."}, "10": {"img": "assets/img/19-gruta-bom-jesus-romaria.jpg", "pos": "45%", "cred": "Turismo Bahia, Interior da Gruta do Bom Jesus da Lapa durante a romaria, 2011. Wikimedia Commons. CC BY-SA 2.0."}, "11": {"img": "assets/img/69-nery-1946-veterano-guerra-paraguai-lapa.jpg", "pos": "58%", "cred": "Missão do Instituto Oswaldo Cruz, romaria de Bom Jesus da Lapa, 1946. Memórias do IOC, t. 45, 1947. Acervo Fiocruz. Domínio público."}, "12": {"img": "assets/img/22-juazeiro-petrolina-ponte.jpg", "pos": "55%", "cred": "Giovane Carneiro, Juazeiro e Petrolina ligadas pela Ponte Presidente Dutra. Wikimedia Commons. CC BY 2.0."}, "13": {"img": "assets/img/05-rua-carinhanha-wells-1886.jpg", "pos": "55%", "cred": "James W. Wells, Rua de Carinhanha, 1886 (viagem de 1875). Internet Archive. Domínio público."}, "14": {"img": "assets/img/08-barco-carranca-proa.jpg", "pos": "50%", "cred": "Glauco Umbelino, Embarcação Travessia III com carranca na proa, 2007. Wikimedia Commons. CC BY 2.0."}, "15": {"img": "assets/img/41-spix-martius-rio-carinhanha.jpg", "pos": "55%", "cred": "Spix e Martius, Rio Carinhanha, Atlas zur Reise in Brasilien (1823–1831). Domínio público."}, "16": {"img": "assets/img/21-porto-juazeiro-hoje.jpg", "pos": "55%", "cred": "Sued Sheila Sarmento, Porto fluvial de Juazeiro (BA). Wikimedia Commons. CC BY 2.0."}, "17": {"img": "", "pos": "", "cred": ""}, "18": {"img": "assets/img/02-rio-alto-morro-lapa.jpg", "pos": "60%", "cred": "Paulo Marcos, O São Francisco visto do alto do morro da Lapa, 2010. Wikimedia Commons. CC BY 2.0."}, "19": {"img": "assets/img/23-sistema-agua-clara-serra-ramalho.jpg", "pos": "50%", "cred": "Ferreira et al., Galeria do Sistema Água Clara (Serra do Ramalho, BA), 2023. Diversity. CC BY 4.0."}};
+
+  function capaDaSala(sala) {
+    var c = CAPAS_SALAS[String(sala.numero)] || {};
+    var est = c.img
+      ? ' style="background-image: linear-gradient(180deg, rgba(12,24,36,.80) 0%, rgba(12,24,36,.28) 32%, rgba(12,24,36,.18) 55%, rgba(12,24,36,.86) 100%), url(\'' + c.img + '\'); background-position: center ' + c.pos + ';"'
+      : '';
+    var h = '<div class="home-hero sala-hero' + (c.img ? '' : ' sem-foto') + '"' + est + '>';
+    h += '  <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-40 sm:pb-32">';
+    h += '    <span class="inline-block text-xs sm:text-sm font-bold uppercase tracking-[0.16em] text-[#e6c77f] hero-sub">Sala ' + sala.numero + ' · Núcleo ' + esc(sala.nucleoRomano) + ' · ' + esc(sala.nucleoTitulo) + '</span>';
+    h += '    <h1 class="font-serif-museu text-3xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.08] mt-2 max-w-4xl">' + esc(sala.titulo) + '</h1>';
+    h += '  </div>';
+    if (c.cred) h += '  <p class="hero-credito">Imagem: ' + esc(c.cred) + '</p>';
+    h += '  <svg class="hero-onda" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">';
+    h += '    <path d="M0,22 C360,0 1080,0 1440,22 L1440,70 L0,70 Z" fill="#a86f25"/>';
+    h += '    <path d="M0,40 C360,20 1080,20 1440,40 L1440,70 L0,70 Z" fill="#835418" opacity=".55"/>';
+    h += '    <path d="M0,48 C360,30 1080,30 1440,48 L1440,70 L0,70 Z" fill="#f3ead8"/>';
+    h += '  </svg>';
+    h += '</div>';
+    return h;
+  }
+
   function renderViewSalas() {
     var el = document.getElementById("view-salas");
     if (!el) return;
 
-    var html = '<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">';
+    var salaFoco = STATE.selectedSalaNum !== 0 ? SALAS.filter(function (s) { return s.numero === STATE.selectedSalaNum; })[0] : null;
+    var html = salaFoco ? capaDaSala(salaFoco) : '';
+    html += '<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">';
     html += '  <div class="border-b border-[#dccdb4] pb-5">';
-    html += '    <span class="text-xs font-bold uppercase tracking-wider text-[#a86f25]">Exposição de Longa Duração · 6 Núcleos · 19 Salas</span>';
-    html += '    <h1 class="font-serif-museu text-3xl sm:text-4xl font-bold text-[#1d3b53] mt-1">Salas Temáticas do Museu (Salas 1 a 19)</h1>';
-    html += '    <p class="text-sm text-[#5a5248] mt-2 max-w-3xl">Cada sala apresenta a síntese curatorial, os blocos de pesquisa histórica e científica, quadros documentais, itens do acervo em domínio público, projeção conceitual da instalação e <strong>perguntas para uso em sala de aula</strong>.</p>';
+    if (!salaFoco) html += '    <span class="text-xs font-bold uppercase tracking-wider text-[#a86f25]">Exposição de Longa Duração · 6 Núcleos · 19 Salas</span>';
+    if (!salaFoco) html += '    <h1 class="font-serif-museu text-3xl sm:text-4xl font-bold text-[#1d3b53] mt-1">Salas Temáticas do Museu (Salas 1 a 19)</h1>';
+    if (!salaFoco) html += '    <p class="text-sm text-[#5a5248] mt-2 max-w-3xl">Cada sala apresenta a síntese curatorial, os blocos de pesquisa histórica e científica, quadros documentais, itens do acervo em domínio público, projeção conceitual da instalação e <strong>perguntas para uso em sala de aula</strong>.</p>';
 
     // Filter by Nucleo
     html += '    <div class="mt-4 flex flex-wrap gap-1.5" role="group" aria-label="Filtrar por núcleo">';
@@ -590,7 +614,7 @@
       html += '    <div>' + renderVerificationBadge(sala.verificacao || "verificado") + '</div>';
       html += '  </div>';
 
-      html += '  <h2 class="font-serif-museu text-2xl sm:text-3xl font-bold text-[#1d3b53] mt-4">' + esc(sala.titulo) + '</h2>';
+      if (!salaFoco) html += '  <h2 class="font-serif-museu text-2xl sm:text-3xl font-bold text-[#1d3b53] mt-4">' + esc(sala.titulo) + '</h2>';
       if (sala.capa && sala.capa.arquivo) {
         html += '  <figure class="mt-4 bg-white rounded-xl overflow-hidden border-2 border-[#c9a65b] shadow-sm">';
         html += '    <img src="' + esc(sala.capa.arquivo) + '" alt="' + esc(sala.capa.legenda || sala.titulo) + '" class="w-full max-h-[480px] object-cover" loading="lazy" />';
@@ -1881,6 +1905,7 @@
     if (viewName === "mapa") renderViewMapa();
     if (viewName === "pesquisa") renderViewPesquisa();
     if (viewName === "participe") renderViewParticipe();
+    if (window.__capaTopo) window.__capaTopo();
 
     if (typeof window.scrollTo === "function") {
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1894,7 +1919,7 @@
       if (h) document.documentElement.style.setProperty("--hdr-h", h.offsetHeight + "px");
     }
     function topo() {
-      var naCapa = document.body.classList.contains("is-home");
+      var naCapa = !!document.querySelector(".view-section:not(.hidden) .home-hero");
       document.body.classList.toggle("home-top", naCapa && window.scrollY < 80);
     }
     window.__capaTopo = topo;
@@ -1917,6 +1942,7 @@
     STATE.selectedNucleo = nucleoRomano;
     STATE.selectedSalaNum = 0;
     renderViewSalas();
+    if (window.__capaTopo) window.__capaTopo();
   };
 
   window.setAcervoSubTab = function (tab) {

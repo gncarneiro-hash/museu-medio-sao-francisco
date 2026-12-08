@@ -165,7 +165,7 @@ body.high-contrast .nav-btn-active {
   color: #fff;
 }
 /* a digitalização de Riedel tem margens claras nos lados: em telas largas, amplia um pouco para escondê-las */
-@media (min-aspect-ratio: 3/2) { .home-hero { background-size: auto, 114% auto; } }
+@media (min-aspect-ratio: 3/2) { .home-hero:not(.sala-hero) { background-size: auto, 114% auto; } }
 .home-hero h1, .home-hero .hero-sub { text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55); }
 .home-hero .hero-credito {
   position: absolute; right: 16px; bottom: 74px; max-width: 60%;
@@ -199,3 +199,9 @@ body.home-top:not(.high-contrast) header nav[aria-label="Menu principal móvel"]
 body.home-top:not(.high-contrast) header button[onclick="openQuickSearch()"] {
   background: rgba(255,255,255,.14) !important; border-color: rgba(255,255,255,.55) !important; color: #fff !important;
 }
+
+
+/* CAPAS DAS SALAS */
+.home-hero.sala-hero { min-height: 66vh; background-size: cover; background-repeat: no-repeat; }
+.home-hero.sala-hero.sem-foto { background: linear-gradient(160deg, #13283a 0%, #1d3b53 55%, #2c5674 100%); }
+@media (max-width: 640px) { .home-hero.sala-hero { min-height: 58vh; } }
