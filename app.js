@@ -192,44 +192,36 @@
 
     var html = '';
 
-    // Hero Banner with Augusto Riedel 1868 (Public Domain) + Museum Crest + Mandatory Credit
-    html += '<div class="hero-ims-backdrop text-[#f3ead8] border-b-4 border-[#a86f25]">';
-    html += '  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">';
-    html += '    <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">';
-    html += '      <div class="max-w-3xl">';
-    html += '        <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded bg-[#13283a]/90 border border-[#c9a65b]/50 text-xs text-[#c9a65b] font-semibold mb-4">';
-    html += '          <span>PROJETO CONCEITUAL E ACERVO DIGITAL</span>';
-    html += '          <span>·</span>';
-    html += '          <span>Bom Jesus da Lapa, Bahia</span>';
-    html += '        </div>';
-    html += '        <h1 class="font-serif-museu text-3xl sm:text-5xl font-bold text-white leading-tight">';
-    html += '          Museu do Médio São Francisco';
-    html += '        </h1>';
-    html += '        <p class="font-serif-museu text-lg sm:text-2xl text-[#f3ead8] mt-4 leading-relaxed">';
-    html += '          “' + esc(ap.missao) + '”';
-    html += '        </p>';
-    html += '        <p class="text-sm sm:text-base text-[#f3ead8]/90 mt-4 leading-relaxed">';
-    html += '          Um museu vivo de natureza, ciência, arte e história no coração do Velho Chico. Enquanto o edifício físico está em fase de articulação institucional, <strong>este portal é a nossa primeira sala aberta ao público</strong> — reunindo as 19 salas temáticas, os titulares de coleção, as fotografias históricas de 1868 e 1912 em domínio público e o Caderno do Trecho pelos viajantes do século XIX.';
-    html += '        </p>';
-    html += '        <div class="mt-7 flex flex-wrap gap-3">';
-    html += '          <button type="button" onclick="navigateTo(\'salas\')" class="px-5 py-2.5 rounded-md bg-[#a86f25] hover:bg-[#835418] text-white font-semibold text-sm shadow transition cursor-pointer">Explorar as 19 Salas →</button>';
-    html += '          <button type="button" onclick="navigateTo(\'acervo\')" class="px-5 py-2.5 rounded-md bg-white/10 hover:bg-white/20 text-white border border-[#c9a65b] font-semibold text-sm transition cursor-pointer">Acervo &amp; Titulares (Modelo IMS)</button>';
-    html += '          <button type="button" onclick="openCadernoDoTrecho()" class="px-5 py-2.5 rounded-md bg-white/10 hover:bg-white/20 text-[#c9a65b] border border-[#c9a65b]/60 font-semibold text-sm transition cursor-pointer">Ler o Caderno do Trecho (1852–1880)</button>';
-    html += '        </div>';
-    html += '        <p class="mt-6 text-[11px] text-[#f3ead8]/80 border-l-2 border-[#c9a65b] pl-3">';
-    html += '          <strong>Imagem de fundo:</strong> Augusto Riedel, <em>Bom Jesus da Lapa</em>, 1868. Coleção D. Pedro II, Biblioteca Nacional / Library of Congress. Domínio público.';
-    html += '        </p>';
-    html += '      </div>';
-    html += '      <div class="shrink-0 flex flex-col items-center mx-auto lg:mx-0">';
-    html += '        <img src="assets/divulgacao/brasao-museu.jpg" alt="Brasão oficial do Museu do Médio São Francisco · Bom Jesus da Lapa, Bahia" class="w-44 h-44 sm:w-56 sm:h-56 rounded-full object-cover border-4 border-[#c9a65b] shadow-2xl" />';
-    html += '        <span class="mt-2 text-[11px] text-[#c9a65b] font-semibold text-center">Brasão Institucional do Museu<br/><em class="text-[10px] opacity-80">(Arte digital conceitual — Regra 3.4)</em></span>';
-    html += '      </div>';
+    // Capa: foto em tela cheia, menu por cima, título no pé da foto e faixa curva (inspirada no Museu do Homem Americano)
+    html += '<div class="home-hero">';
+    html += '  <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-28 sm:pb-36">';
+    html += '    <span class="inline-block text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-[#e6c77f] hero-sub">Bom Jesus da Lapa · Bahia</span>';
+    html += '    <h1 class="font-serif-museu text-4xl sm:text-6xl lg:text-7xl font-bold text-white leading-[1.05] mt-2 max-w-4xl">Museu do Médio São Francisco</h1>';
+    html += '    <p class="hero-sub font-serif-museu italic text-lg sm:text-2xl text-white/95 mt-4 max-w-3xl leading-snug">“' + esc(ap.missao) + '”</p>';
+    html += '  </div>';
+    html += '  <p class="hero-credito">Foto: Augusto Riedel, <em>Bom Jesus da Lapa</em>, 1868. Coleção D. Pedro II, Biblioteca Nacional / Library of Congress. Domínio público.</p>';
+    html += '  <svg class="hero-onda" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">';
+    html += '    <path d="M0,22 C360,0 1080,0 1440,22 L1440,70 L0,70 Z" fill="#a86f25"/>';
+    html += '    <path d="M0,40 C360,20 1080,20 1440,40 L1440,70 L0,70 Z" fill="#835418" opacity=".55"/>';
+    html += '    <path d="M0,48 C360,30 1080,30 1440,48 L1440,70 L0,70 Z" fill="#f3ead8"/>';
+    html += '  </svg>';
+    html += '</div>';
+
+    // Apresentação curta logo abaixo da foto
+    html += '<div class="bg-[#f3ead8]">';
+    html += '  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-4">';
+    html += '    <h2 class="font-serif-museu text-2xl sm:text-4xl font-bold text-[#1d3b53]">Um museu vivo do Velho Chico</h2>';
+    html += '    <p class="text-base sm:text-lg text-[#2b2620] mt-4 leading-relaxed">Natureza, ciência, arte e história no coração do Médio São Francisco. Enquanto o edifício está em fase de articulação institucional, <strong>este portal é a nossa primeira sala aberta ao público</strong>: 19 salas temáticas, os titulares da coleção, as fotografias históricas de 1868 e 1912 em domínio público e o Caderno do Trecho pelos viajantes do século XIX.</p>';
+    html += '    <button type="button" onclick="navigateTo(\'salas\')" class="mt-4 text-[#835418] hover:text-[#1d3b53] font-semibold underline underline-offset-4 cursor-pointer">Ver mais: as 19 salas →</button>';
+    html += '    <div class="mt-6 flex flex-wrap gap-3">';
+    html += '      <button type="button" onclick="navigateTo(\'acervo\')" class="px-5 py-2.5 rounded-md bg-[#1d3b53] hover:bg-[#13283a] text-white font-semibold text-sm transition cursor-pointer">Acervo &amp; Titulares</button>';
+    html += '      <button type="button" onclick="openCadernoDoTrecho()" class="px-5 py-2.5 rounded-md border-2 border-[#a86f25] text-[#835418] hover:bg-[#a86f25] hover:text-white font-semibold text-sm transition cursor-pointer">Ler o Caderno do Trecho (1852–1880)</button>';
     html += '    </div>';
     html += '  </div>';
     html += '</div>';
 
     // Key Metrics Strip
-    html += '<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 relative z-10">';
+    html += '<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 relative z-10">';
     html += '  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">';
     (ap.metricasChave || []).forEach(function (m) {
       html += '<div class="surface-card bg-[#faf6ee] border border-[#dccdb4] rounded-lg p-4 shadow-sm">';
@@ -1859,6 +1851,8 @@
   // ========================================================================
   function navigateTo(viewName) {
     STATE.currentView = viewName;
+    document.body.classList.toggle("is-home", viewName === "museu");
+    if (window.__capaTopo) window.__capaTopo();
     var views = ["museu", "salas", "acervo", "cidades", "linha-do-tempo", "mapa", "pesquisa", "participe"];
     views.forEach(function (v) {
       var sec = document.getElementById("view-" + v);
@@ -1892,6 +1886,23 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
   }
+
+  // Capa: altura do cabeçalho (para a foto passar por baixo dele) e menu transparente só no topo
+  (function () {
+    function medir() {
+      var h = document.querySelector("header");
+      if (h) document.documentElement.style.setProperty("--hdr-h", h.offsetHeight + "px");
+    }
+    function topo() {
+      var naCapa = document.body.classList.contains("is-home");
+      document.body.classList.toggle("home-top", naCapa && window.scrollY < 80);
+    }
+    window.__capaTopo = topo;
+    window.addEventListener("scroll", topo, { passive: true });
+    window.addEventListener("resize", function () { medir(); topo(); });
+    window.addEventListener("load", medir);
+    medir();
+  })();
 
   // Expose interactive handlers globally
   window.navigateTo = navigateTo;

@@ -149,3 +149,53 @@ body.high-contrast .nav-btn-active {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+
+/* CAPA NOVA */
+.home-hero {
+  position: relative;
+  min-height: 92vh;
+  margin-top: calc(-1 * var(--hdr-h, 0px));
+  padding-top: var(--hdr-h, 0px);
+  display: flex;
+  align-items: flex-end;
+  background:
+    linear-gradient(180deg, rgba(12, 24, 36, 0.78) 0%, rgba(12, 24, 36, 0.25) 30%, rgba(12, 24, 36, 0.10) 55%, rgba(12, 24, 36, 0.80) 100%),
+    url('assets/img/01-lapa-1868-riedel.jpg') center 45% / cover no-repeat;
+  color: #fff;
+}
+/* a digitalização de Riedel tem margens claras nos lados: em telas largas, amplia um pouco para escondê-las */
+@media (min-aspect-ratio: 3/2) { .home-hero { background-size: auto, 114% auto; } }
+.home-hero h1, .home-hero .hero-sub { text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55); }
+.home-hero .hero-credito {
+  position: absolute; right: 16px; bottom: 74px; max-width: 60%;
+  font-size: 10.5px; color: rgba(255, 255, 255, 0.78); text-align: right; text-shadow: 0 1px 4px rgba(0,0,0,.7);
+}
+.home-hero .hero-onda { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 70px; display: block; }
+@media (max-width: 640px) {
+  .home-hero { min-height: 82vh; }
+  .home-hero .hero-onda { height: 42px; }
+  .home-hero .hero-credito { bottom: 48px; max-width: 80%; }
+}
+
+/* Menu transparente por cima da foto, só na capa e só no topo da página */
+header { transition: background-color .25s ease, border-color .25s ease; }
+body.home-top:not(.high-contrast) header {
+  background: transparent !important; border-color: transparent !important;
+  -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+}
+body.home-top:not(.high-contrast) header .font-serif-museu,
+body.home-top:not(.high-contrast) header .text-\[\#5a5248\],
+body.home-top:not(.high-contrast) header nav { color: #fff !important; text-shadow: 0 1px 6px rgba(0,0,0,.6); }
+body.home-top:not(.high-contrast) header nav button {
+  background: transparent !important; color: #fff !important; border-radius: 0; font-weight: 600;
+}
+body.home-top:not(.high-contrast) header nav button.nav-btn-active { box-shadow: inset 0 -2px 0 var(--ouro-claro); }
+body.home-top:not(.high-contrast) header nav[aria-label="Menu principal"] button { position: relative; }
+body.home-top:not(.high-contrast) header nav[aria-label="Menu principal"] button + button::before {
+  content: ""; position: absolute; left: -3px; top: 28%; height: 44%; border-left: 1.5px solid rgba(255,255,255,.7);
+}
+body.home-top:not(.high-contrast) header nav[aria-label="Menu principal móvel"] { border-color: rgba(255,255,255,.25) !important; }
+body.home-top:not(.high-contrast) header button[onclick="openQuickSearch()"] {
+  background: rgba(255,255,255,.14) !important; border-color: rgba(255,255,255,.55) !important; color: #fff !important;
+}
