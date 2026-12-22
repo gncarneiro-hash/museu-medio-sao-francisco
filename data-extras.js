@@ -3958,6 +3958,15 @@ window.MUSEU_EXTRAS = {
   "atualidades": [
     {
       "data": "novembro de 2026",
+      "titulo": "O Ensino Médio no território Quilombola de Rio das Rãs: História, Conquistas e Desafios",
+      "autores": "Simone Nunes de Souza Rodrigues",
+      "revista": "Revista Coletivo SECONBA (UNEB)",
+      "resumo": "A história de como o Ensino Médio chegou ao quilombo de Rio das Rãs, em Bom Jesus da Lapa: da Telessala às aulas transmitidas (EMITEC) e ao ensino presencial. A pesquisa ouve lideranças, estudantes, pais e professores e trata a escola no território como parte da luta quilombola por direitos.",
+      "paraOMuseu": "A escola como capítulo da luta de Rio das Rãs (Sala 11, Quilombos do São Francisco).",
+      "link": "https://revistas.uneb.br/seconba/article/view/26848"
+    },
+    {
+      "data": "novembro de 2026",
       "titulo": "“Ser”, “fazer” e “mostrar fazer” na Caretagem de Bom Jesus da Lapa (BA)",
       "autores": "Amanda Jardim e Raphael Rodrigues",
       "revista": "Revista de Antropologia da UFSCar, v. 17, n. 2",
@@ -3973,6 +3982,33 @@ window.MUSEU_EXTRAS = {
       "resumo": "Resultado da tese “Letramentos em escritas de fé: as cartas dos devotos de Bom Jesus da Lapa”. A pesquisa de campo, feita no Santuário, analisa as cartas que os romeiros escrevem ao Bom Jesus como uma prática de escrita ligada à fé e à vida coletiva.",
       "paraOMuseu": "A voz escrita dos romeiros: sala dos milagres e romaria (Sala 10).",
       "link": "https://doi.org/10.47249/rba20261092"
+    },
+    {
+      "data": "setembro de 2026",
+      "titulo": "Interseccionalidade em territórios insurgentes: a re(ex)sistência de mulheres quilombolas em zonas de crimes ambientais",
+      "autores": "Gabriela Caroline Batista dos Santos, Claudia Batista da Silva, Tihara Rodrigues Pereira e Thiago Ribeiro Rafagnin",
+      "revista": "Revista Ibero-Americana de Humanidades, Ciências e Educação, v. 12, n. 9",
+      "resumo": "Resumo expandido de uma dissertação de mestrado da UFOB, feita com quinze mulheres do quilombo Lagoa das Piranhas, em Bom Jesus da Lapa. Segundo os autores, a lagoa foi contaminada pelo projeto de irrigação Formoso, e as mulheres estão no centro da denúncia, da mobilização e da guarda dos saberes tradicionais.",
+      "paraOMuseu": "Quilombos, água e irrigação (Salas 11 e 12).",
+      "link": "https://doi.org/10.51891/rease.v12i9.29742"
+    },
+    {
+      "data": "julho de 2026",
+      "titulo": "Navegação a vapor no alto São Francisco oitocentista: investidores, estado e ambiente",
+      "autores": "Jorge Lucas Simões Minella",
+      "revista": "Revista Crítica Histórica (UFAL), v. 17, n. 33",
+      "resumo": "As tentativas de levar o vapor ao rio acima da cachoeira de Paulo Afonso, entre as décadas de 1830 e 1880. O autor mostra que a iniciativa partiu de negociantes e proprietários ligados à economia interna, e que as dificuldades do rio e a concorrência das embarcações tradicionais pesaram no fracasso inicial.",
+      "paraOMuseu": "A pré-história dos vapores do São Francisco (Sala 7).",
+      "link": "https://doi.org/10.28998/rchv17n33.2026.0002"
+    },
+    {
+      "data": "junho de 2026",
+      "titulo": "Degradación ambiental: trauma simbólico e identidad ribereña en el río São Francisco, Brasil",
+      "autores": "Cynara Sento-Sé, Luz Marina Sento-Sé e Sidnay Fernandes dos Santos",
+      "revista": "Revista Integración (El Salvador), v. 14, número especial",
+      "resumo": "Artigo em espanhol, a partir de narrativas orais colhidas na Ilha de Canabrava, em Bom Jesus da Lapa. Para os ribeirinhos ouvidos, o rio nunca foi só um recurso: era um sujeito. A sua degradação aparece nos relatos como angústia, luto antecipado e silêncio.",
+      "paraOMuseu": "A voz dos ribeirinhos e os encantados do rio (Sala 15).",
+      "link": "https://revistas.usonsonate.edu.sv/index.php/integracion/article/view/83"
     },
     {
       "data": "2026",
