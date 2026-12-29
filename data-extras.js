@@ -917,8 +917,8 @@ window.MUSEU_EXTRAS = {
       "nome": "F. Nery Guimarães, J. Fontes e Noel Nutels",
       "datas": "Missão IOC (1946) · Noel Nutels e SUSA (1913–1973)",
       "papel": "Médicos sanitaristas e documentaristas das missões de saúde em Bom Jesus da Lapa",
-      "resumoCurto": "Autores do grande inquérito sanitário de 905 fichas na romaria de agosto de 1946 (Nery Guimarães e J. Fontes) e das missões aéreas e filmagens da SUSA na Lapa nos anos 1950–1960 (Noel Nutels).",
-      "biografiaCompleta": "A saúde pública deixou registros documentais e visuais preciosos de Bom Jesus da Lapa em meados do século XX. Em 31 de julho de 1946, o médico F. Nery Guimarães e o fotógrafo J. Fontes voaram do Rio à Lapa pelo Instituto Oswaldo Cruz, examinando cerca de mil romeiros (905 fichas) e descrevendo detalhadamente a cidade de 1.000 casas invadida por 50 mil peregrinos. Na década seguinte, o médico sanitarista Noel Nutels (1913–1973), criador do Serviço de Unidades Sanitárias Aéreas (SUSA, 1956), pousou com suas equipes volantes em Bom Jesus da Lapa e registrou em película as mais antigas imagens em movimento conhecidas da cidade e do santuário, preservadas na Casa de Oswaldo Cruz (Fiocruz).",
+      "resumoCurto": "Autores do grande inquérito sanitário de 905 fichas na romaria de agosto de 1946 (Nery Guimarães e J. Fontes) e das missão aérea do SUSA planejada para a romaria de 1956 e das filmagens na Lapa (Noel Nutels).",
+      "biografiaCompleta": "A saúde pública deixou registros documentais e visuais preciosos de Bom Jesus da Lapa em meados do século XX. Em 31 de julho de 1946, o médico F. Nery Guimarães e o fotógrafo J. Fontes voaram do Rio à Lapa pelo Instituto Oswaldo Cruz, examinando cerca de mil romeiros (905 fichas) e descrevendo detalhadamente a cidade de 1.000 casas invadida por 50 mil peregrinos. Na década seguinte, o médico sanitarista Noel Nutels (1913–1973), criador do Serviço de Unidades Sanitárias Aéreas (SUSA, 1956), incluiu Bom Jesus da Lapa na segunda expedição do serviço, prevista para agosto de 1956 (segundo Orígenes Lessa; data exata a confirmar), e registrou em película algumas das mais antigas imagens em movimento conhecidas da cidade e do santuário, preservadas na Casa de Oswaldo Cruz (Fiocruz).",
       "cronologia": [
         {
           "ano": "1913",
@@ -955,11 +955,11 @@ window.MUSEU_EXTRAS = {
       "videos": [
         {
           "titulo": "Bom Jesus da Lapa, Bahia – Noel Nutels",
-          "ano": "Filmagens anos 1950–1960 · Edição 2000",
+          "ano": "Filmagens de meados do século XX (ano a confirmar) · Edição 2000",
           "direcao": "Acervo Noel Nutels (SUSA) · Direção da montagem: Stella Oswaldo Cruz Penido (Casa de Oswaldo Cruz / VideoSaúde Fiocruz)",
           "duracao": "20 min · 16 mm (digitalizado)",
           "descricao": "Um dos mais antigos registros em filme conhecidos sobre Bom Jesus da Lapa. Reúne as películas originais em 16 mm filmadas pelas missões do médico sanitarista Noel Nutels e do Serviço de Unidades Sanitárias Aéreas (SUSA).",
-          "resenha": "Resenha e valor histórico: Organizado pela pesquisadora e documentarista Stella Oswaldo Cruz Penido na Casa de Oswaldo Cruz (Fiocruz), o filme recupera as películas filmadas por Noel Nutels em suas missões sanitárias pelo rio São Francisco. Mostra a navegação fluvial, a chegada a Bom Jesus da Lapa, a subida dos romeiros pela escadaria da gruta, os ex-votos e o trabalho de saúde pública (abreugrafia e combate à tuberculose e às endemias rurais).",
+          "resenha": "Resenha e valor histórico: Organizado pela pesquisadora e documentarista Stella Oswaldo Cruz Penido na Casa de Oswaldo Cruz (Fiocruz), o filme recupera as películas filmadas por Noel Nutels em suas missões sanitárias pelo rio São Francisco. Mostra a navegação fluvial, a chegada a Bom Jesus da Lapa, a subida dos romeiros pela escadaria da gruta e os ex-votos.",
           "acervo": "Casa de Oswaldo Cruz (COC) / VideoSaúde Distribuidora da Fiocruz",
           "youtubeId": "cY5C2E4IzQE",
           "youtubeUrl": "https://www.youtube.com/watch?v=cY5C2E4IzQE",
@@ -1161,7 +1161,7 @@ window.MUSEU_EXTRAS = {
         },
         {
           "autor": "Noel Nutels (SUSA) e Stella Oswaldo Cruz Penido (Fiocruz)",
-          "ano": "Anos 1950–1960 (filme de 2000)",
+          "ano": "Filme de 2000 (filmagens: ano a confirmar)",
           "trecho": "Registram em película as mais antigas imagens em movimento conhecidas de Bom Jesus da Lapa, reunidas no documentário de 20 min da Casa de Oswaldo Cruz / Fiocruz."
         },
         {
@@ -1173,7 +1173,7 @@ window.MUSEU_EXTRAS = {
       "videos": [
         {
           "titulo": "Bom Jesus da Lapa, Bahia – Noel Nutels",
-          "ano": "Filmagens anos 1950–1960 · Edição 2000",
+          "ano": "Filmagens de meados do século XX (ano a confirmar) · Edição 2000",
           "direcao": "Acervo Noel Nutels (SUSA) · Direção: Stella Oswaldo Cruz Penido (Fiocruz)",
           "duracao": "20 min · 16 mm",
           "descricao": "Um dos mais antigos registros em filme conhecidos sobre Bom Jesus da Lapa, preservado no acervo da Casa de Oswaldo Cruz / VideoSaúde Fiocruz.",
@@ -2571,8 +2571,8 @@ window.MUSEU_EXTRAS = {
       "id": "item-32",
       "titulo": "Filme documental: Bom Jesus da Lapa, Bahia – Noel Nutels (Acervo SUSA)",
       "titularId": "noel-nutels-nery-guimaraes",
-      "titularNome": "Noel Nutels (filmagens anos 1950–60) / Dir. Stella Oswaldo Cruz Penido (2000)",
-      "ano": "Anos 1950–1960 (edição 2000)",
+      "titularNome": "Noel Nutels (filmagens, ano a confirmar) / Dir. Stella Oswaldo Cruz Penido (2000)",
+      "ano": "Edição de 2000 (filmagens: ano a confirmar)",
       "cidadeId": "bom-jesus-da-lapa",
       "local": "Bom Jesus da Lapa, Bahia",
       "sala": 9,
