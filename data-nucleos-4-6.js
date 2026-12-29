@@ -130,11 +130,6 @@ window.MUSEU_NUCLEOS_4_6 = [
           "54-juazeiro-petrolina-ponte-giovane-carneiro.jpg",
           "06-vapor-sao-salvador-1868.jpg",
           "07-benjamim-guimaraes-pirapora.jpg",
-          "29-gautherot-vapor-sao-salvador-ia.jpg",
-          "30-gautherot-roda-de-popa-canoas-ia.jpg",
-          "31-gautherot-embarque-prancha-sacarias-ia.jpg",
-          "32-gautherot-navegacao-mineira-barranca-ia.jpg",
-          "33-gautherot-embarque-gado-barranca-ia.jpg",
           "08-barco-carranca-proa.jpg",
           "09-carranca-mam-bahia.jpg",
           "10-remeiros-ajoujo-wells-1886.jpg"

@@ -817,7 +817,7 @@ window.MUSEU_EXTRAS = {
       "datas": "Paris, 1910 – Rio de Janeiro, 1996",
       "papel": "Fotógrafo franco-brasileiro que documentou os vapores, as carrancas, as barcas e a romaria de Bom Jesus da Lapa em 1946",
       "resumoCurto": "Percorreu o Médio São Francisco em 1946 ao lado de Pierre Verger, registrando a rotina dos barcos a vapor ('gaiolas'), cerca de 30 carrancas de proa nas barcas atracadas em Bom Jesus da Lapa e o cotidiano da romaria.",
-      "biografiaCompleta": "Formado em arquitetura e ligado ao Museu do Homem de Paris, Marcel Gautherot radicou-se no Brasil em 1940, colaborando com o SPHAN (atual IPHAN) de Rodrigo Melo Franco de Andrade. Em 1946, desceu o São Francisco em companhia de Pierre Verger, fotografando com sua câmera Rolleiflex a rotina dos barcos a vapor (como o vapor São Salvador e as embarcações da Navegação Mineira do São Francisco, suas grandes rodas de popa de madeira, o embarque por pranchas de tábuas, as redes e sacarias nos conveses e o manejo do gado nas barrancas), além das barcas de comércio, dos remeiros, de cerca de 30 carrancas de proa reunidas na festa de Bom Jesus da Lapa, do casamento coletivo e do interior da gruta. Seu arquivo com mais de 25 mil imagens foi adquirido em 1999 pelo Instituto Moreira Salles (IMS). Abaixo são apresentadas 5 fotografias dessa série sobre a rotina dos barcos a vapor em versões manipuladas por inteligência artificial para colorização e melhoria de resolução, devidamente identificadas com o aviso obrigatório da Regra 3.4 ('Imagem recriada digitalmente, não é registro original').",
+      "biografiaCompleta": "Formado em arquitetura e ligado ao Museu do Homem de Paris, Marcel Gautherot radicou-se no Brasil em 1940, colaborando com o SPHAN (atual IPHAN) de Rodrigo Melo Franco de Andrade. Em 1946, desceu o São Francisco em companhia de Pierre Verger, fotografando com sua câmera Rolleiflex a rotina dos barcos a vapor (como o vapor São Salvador e as embarcações da Navegação Mineira do São Francisco, suas grandes rodas de popa de madeira, o embarque por pranchas de tábuas, as redes e sacarias nos conveses e o manejo do gado nas barrancas), além das barcas de comércio, dos remeiros, de cerca de 30 carrancas de proa reunidas na festa de Bom Jesus da Lapa, do casamento coletivo e do interior da gruta. Seu arquivo com mais de 25 mil imagens foi adquirido em 1999 pelo Instituto Moreira Salles (IMS). As fotografias dessa série podem ser vistas no acervo do IMS; o museu só exibirá imagens de Gautherot com autorização do Instituto.",
       "cronologia": [
         {
           "ano": "1910",
@@ -2658,123 +2658,6 @@ window.MUSEU_EXTRAS = {
       "fontes": [
         "Cinelatino. 'A Cidade do Futuro (Cláudio Marques e Marília Hughes, 2016)'.",
         "44.ª Mostra Internacional de Cinema de São Paulo. 'Sobradinho (Cláudio Marques e Marília Hughes, 2020, 70 min)'."
-      ]
-    },
-    {
-      "id": "item-36",
-      "titulo": "Vapor 'São Salvador' navegando no Rio São Francisco (colorizada e restaurada por IA)",
-      "titularId": "marcel-gautherot",
-      "titularNome": "Marcel Gautherot (original 1946, Acervo IMS) · Colorização e resolução por IA",
-      "ano": "1946 (original P&B) / Colorização digital IA",
-      "cidadeId": "bom-jesus-da-lapa",
-      "local": "Rio São Francisco (Médio São Francisco)",
-      "sala": 7,
-      "tema": "Navegação e Vapores",
-      "arquivo": "assets/img/29-gautherot-vapor-sao-salvador-ia.jpg",
-      "exibir_imagem": true,
-      "licenca": "acervo-ims-colorizado-ia",
-      "avisoIA": "Imagem recriada digitalmente, não é registro original — Fotografia original em P&B de Marcel Gautherot (exposta no IMS), manipulada por IA para dar cor e melhorar a resolução.",
-      "verificacao": "verificado",
-      "credito": "Fotografia original: Marcel Gautherot, Vapor São Salvador no Rio São Francisco, c. 1946 (Acervo Instituto Moreira Salles — IMS). Versão manipulada por IA para colorização e melhoria de resolução ('Imagem recriada digitalmente, não é registro original').",
-      "descricao": "O histórico vapor a lenha 'São Salvador' (o mesmo citado pelo médico F. Nery Guimarães na romaria de agosto de 1946 em Bom Jesus da Lapa) navegando pelo leito largo do Médio São Francisco, impulsionado por sua grande roda de popa que levanta espuma branca e soltando fumaça escura pela chaminé, com os dois conveses repletos de passageiros.",
-      "citacaoOriginal": "Em agosto de 1946, o relatório do Instituto Oswaldo Cruz registrou a chegada do vapor 'São Salvador' a Bom Jesus da Lapa rebocando chatas apinhadas de romeiros.",
-      "original": "Fotografia original em preto e branco no Acervo Instituto Moreira Salles (IMS) — https://ims.com.br/titular-colecao/marcel-gautherot/",
-      "fontes": [
-        "Acervo Instituto Moreira Salles (IMS) — Coleção Marcel Gautherot (série Rio São Francisco, 1946).",
-        "Guimarães, F. Nery. Memórias do Instituto Oswaldo Cruz, t. 45, fasc. 1, 1947."
-      ]
-    },
-    {
-      "id": "item-37",
-      "titulo": "Roda de popa de vapor ('gaiola') e barqueiros em canoas no São Francisco (colorizada e restaurada por IA)",
-      "titularId": "marcel-gautherot",
-      "titularNome": "Marcel Gautherot (original 1946, Acervo IMS) · Colorização e resolução por IA",
-      "ano": "1946 (original P&B) / Colorização digital IA",
-      "cidadeId": "bom-jesus-da-lapa",
-      "local": "Rio São Francisco (Médio São Francisco)",
-      "sala": 7,
-      "tema": "Navegação e Vapores",
-      "arquivo": "assets/img/30-gautherot-roda-de-popa-canoas-ia.jpg",
-      "exibir_imagem": true,
-      "licenca": "acervo-ims-colorizado-ia",
-      "avisoIA": "Imagem recriada digitalmente, não é registro original — Fotografia original em P&B de Marcel Gautherot (exposta no IMS), manipulada por IA para dar cor e melhorar a resolução.",
-      "verificacao": "verificado",
-      "credito": "Fotografia original: Marcel Gautherot, Roda de popa de vapor e canoas no Rio São Francisco, c. 1946 (Acervo Instituto Moreira Salles — IMS). Versão manipulada por IA para colorização e melhoria de resolução ('Imagem recriada digitalmente, não é registro original').",
-      "descricao": "Enquadramento aproximado da monumental roda de pás de madeira e ferragens na popa de um vapor sanfranciscano, vendo-se em primeiro plano barqueiros com chapéus de palha e de couro trabalhando em canoas e botes encostados ao casco.",
-      "citacaoOriginal": "",
-      "original": "Fotografia original em preto e branco no Acervo Instituto Moreira Salles (IMS) — https://ims.com.br/titular-colecao/marcel-gautherot/",
-      "fontes": [
-        "Acervo Instituto Moreira Salles (IMS) — Coleção Marcel Gautherot (série Rio São Francisco, 1946).",
-        "Segala, Lygia. 'A coleção fotográfica de Marcel Gautherot'. Anais do Museu Paulista, v. 13, n. 2, 2005."
-      ]
-    },
-    {
-      "id": "item-38",
-      "titulo": "Rotina de embarque pela prancha de madeira: passageiros, padre, redes e sacarias no vapor (colorizada por IA)",
-      "titularId": "marcel-gautherot",
-      "titularNome": "Marcel Gautherot (original 1946, Acervo IMS) · Colorização e resolução por IA",
-      "ano": "1946 (original P&B) / Colorização digital IA",
-      "cidadeId": "bom-jesus-da-lapa",
-      "local": "Rio São Francisco (Médio São Francisco)",
-      "sala": 7,
-      "tema": "Navegação e Vapores",
-      "arquivo": "assets/img/31-gautherot-embarque-prancha-sacarias-ia.jpg",
-      "exibir_imagem": true,
-      "licenca": "acervo-ims-colorizado-ia",
-      "avisoIA": "Imagem recriada digitalmente, não é registro original — Fotografia original em P&B de Marcel Gautherot (exposta no IMS), manipulada por IA para dar cor e melhorar a resolução.",
-      "verificacao": "verificado",
-      "credito": "Fotografia original: Marcel Gautherot, Embarque de passageiros em vapor no Rio São Francisco, c. 1946 (Acervo Instituto Moreira Salles — IMS). Versão manipulada por IA para colorização e melhoria de resolução ('Imagem recriada digitalmente, não é registro original').",
-      "descricao": "Cena clássica da rotina dos vapores no Médio São Francisco: passageiros de terno e chapéu e um padre de batina preta caminham sobre a estreita prancha de madeira estendida sobre a água rasa até o convés inferior, repleto de pilhas de sacaria, fardos e redes de dormir atadas às colunas, enquanto um oficial observa da amurada do convés superior (1ª classe).",
-      "citacaoOriginal": "",
-      "original": "Fotografia original em preto e branco no Acervo Instituto Moreira Salles (IMS) — https://ims.com.br/titular-colecao/marcel-gautherot/",
-      "fontes": [
-        "Acervo Instituto Moreira Salles (IMS) — Coleção Marcel Gautherot (série Rio São Francisco, 1946)."
-      ]
-    },
-    {
-      "id": "item-39",
-      "titulo": "Vapores da 'Navegação Mineira do São Francisco' atracados na barranca (colorizada e restaurada por IA)",
-      "titularId": "marcel-gautherot",
-      "titularNome": "Marcel Gautherot (original 1946, Acervo IMS) · Colorização e resolução por IA",
-      "ano": "1946 (original P&B) / Colorização digital IA",
-      "cidadeId": "pirapora",
-      "local": "Médio São Francisco (linha Minas–Bahia)",
-      "sala": 7,
-      "tema": "Navegação e Vapores",
-      "arquivo": "assets/img/32-gautherot-navegacao-mineira-barranca-ia.jpg",
-      "exibir_imagem": true,
-      "licenca": "acervo-ims-colorizado-ia",
-      "avisoIA": "Imagem recriada digitalmente, não é registro original — Fotografia original em P&B de Marcel Gautherot (exposta no IMS), manipulada por IA para dar cor e melhorar a resolução.",
-      "verificacao": "verificado",
-      "credito": "Fotografia original: Marcel Gautherot, Vapor da Navegação Mineira do São Francisco atracado na barranca, c. 1946 (Acervo Instituto Moreira Salles — IMS). Versão manipulada por IA para colorização e melhoria de resolução ('Imagem recriada digitalmente, não é registro original').",
-      "descricao": "Dois vapores a lenha — destacando-se em primeiro plano o gaiola com o letreiro 'NAVEGAÇÃO MINEIRA DO SÃO FRANCISCO' — encostados diretamente no barranco sombreado por árvores. Dezenas de passageiros aglomeram-se nos conveses (com redes armadas no tombadilho) e moradores aguardam na margem.",
-      "citacaoOriginal": "",
-      "original": "Fotografia original em preto e branco no Acervo Instituto Moreira Salles (IMS) — https://ims.com.br/titular-colecao/marcel-gautherot/",
-      "fontes": [
-        "Acervo Instituto Moreira Salles (IMS) — Coleção Marcel Gautherot (série Rio São Francisco, 1946)."
-      ]
-    },
-    {
-      "id": "item-40",
-      "titulo": "Lida e embarque de gado na prancha à margem do São Francisco (colorizada e restaurada por IA)",
-      "titularId": "marcel-gautherot",
-      "titularNome": "Marcel Gautherot (original 1946, Acervo IMS) · Colorização e resolução por IA",
-      "ano": "1946 (original P&B) / Colorização digital IA",
-      "cidadeId": "bom-jesus-da-lapa",
-      "local": "Barranca do Médio São Francisco",
-      "sala": 7,
-      "tema": "Navegação e Vapores",
-      "arquivo": "assets/img/33-gautherot-embarque-gado-barranca-ia.jpg",
-      "exibir_imagem": true,
-      "licenca": "acervo-ims-colorizado-ia",
-      "avisoIA": "Imagem recriada digitalmente, não é registro original — Fotografia original em P&B de Marcel Gautherot (exposta no IMS), manipulada por IA para dar cor e melhorar a resolução.",
-      "verificacao": "verificado",
-      "credito": "Fotografia original: Marcel Gautherot, Embarque de rês na margem do Rio São Francisco, c. 1946 (Acervo Instituto Moreira Salles — IMS). Versão manipulada por IA para colorização e melhoria de resolução ('Imagem recriada digitalmente, não é registro original').",
-      "descricao": "Três trabalhadores ribeirinhos na praia barrenta do São Francisco puxam e levantam uma rês junto à prancha de madeira de embarque, vendo-se ao fundo o casario caiado, telhados coloniais e coqueiros de uma vila ribeirinha.",
-      "citacaoOriginal": "",
-      "original": "Fotografia original em preto e branco no Acervo Instituto Moreira Salles (IMS) — https://ims.com.br/titular-colecao/marcel-gautherot/",
-      "fontes": [
-        "Acervo Instituto Moreira Salles (IMS) — Coleção Marcel Gautherot (série Rio São Francisco, 1946)."
       ]
     },
     {
