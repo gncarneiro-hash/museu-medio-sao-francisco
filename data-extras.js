@@ -3440,6 +3440,27 @@ window.MUSEU_EXTRAS = {
       "fontes": [
         "Wikimedia Commons, File:Adolfo-Lutz.jpg (licença: Public domain)."
       ]
+    },
+    {
+      "id": "item-75",
+      "titulo": "Noel Nutels, o médico que levou o avião da saúde ao sertão",
+      "titularId": "noel-nutels-nery-guimaraes",
+      "titularNome": "F. Nery Guimarães, J. Fontes e Noel Nutels",
+      "ano": "1958",
+      "cidadeId": "",
+      "local": "Brasil",
+      "sala": 9,
+      "tema": "Saúde e Expedições Científicas",
+      "arquivo": "assets/img/77-noel-nutels-1958.jpg",
+      "exibir_imagem": true,
+      "licenca": "dominio-publico",
+      "verificacao": "verificado",
+      "credito": "Fotógrafo não identificado, 1958. Fundo Correio da Manhã, Arquivo Nacional. Via Wikimedia Commons (File:Noel Nutels 1 (1958).tif). Domínio público.",
+      "descricao": "Retrato do médico Noel Nutels (1913–1973) em 1958, nos anos em que o Serviço de Unidades Sanitárias Aéreas, criado por ele, atendia romeiros em Bom Jesus da Lapa.",
+      "original": "Arquivo Nacional, Fundo Correio da Manhã",
+      "fontes": [
+        "Wikimedia Commons, File:Noel Nutels 1 (1958).tif (licença: Public domain)."
+      ]
     }
   ],
   "linhaDoTempo": [
@@ -3530,7 +3551,7 @@ window.MUSEU_EXTRAS = {
       "eixo": 10,
       "tema": "Romaria e Fé",
       "verificacao": "verificado",
-      "texto": "Francisco de Mendonça Mar recolhe-se à gruta da Lapa como eremita (1691); ordenado padre (as fontes divergem entre 1700 no Santuário Mariano, 1706 em Micek e 1709 em Souza e Sampaio), inicia a romaria e pede ao rei D. João V (1717) terras para um hospital.",
+      "texto": "Francisco de Mendonça Mar recolhe-se à gruta da Lapa como eremita (1691); ordenado padre (as fontes divergem entre 1700 no Santuário Mariano, 1706 em Micek e 1709 em Souza e Sampaio), inicia a romaria e pede ao rei D. João V (1717) terras para sustentar os romeiros e a enfermaria da Lapa. O rei aprova em fevereiro de 1719.",
       "fonte": "Santuário Mariano (1722); Segura (1937)"
     },
     {
