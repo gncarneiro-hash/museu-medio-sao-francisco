@@ -894,7 +894,7 @@ window.MUSEU_EXTRAS = {
       "ondeEstaOriginal": {
         "instituicao": "Fundação Pierre Verger (Salvador, Bahia)",
         "colecao": "Acervo Fotográfico Pierre Verger — Série Rio São Francisco e Bom Jesus da Lapa (1946)",
-        "link": "https://www.pierreverger.org/",
+        "link": "https://pierreverger.org/fototeca/",
         "comoPedir": "Obras sob gestão de direitos da Fundação Pierre Verger (Salvador). Reproduções para a futura Galeria Permanente Pierre Verger na Sala 10 do museu dependem de convênio e licenciamento formal junto à Fundação."
       },
       "publicacoesExposicoes": [
@@ -2540,7 +2540,7 @@ window.MUSEU_EXTRAS = {
       "credito": "Pierre Verger, Série Bom Jesus da Lapa e Rio São Francisco, 1946. Acervo Fundação Pierre Verger (Salvador). Direitos reservados (exibição apenas de ficha e link externo conforme Regra 3.4).",
       "descricao": "Fotografias realizadas por Pierre Verger em 1946 na viagem conjunta com Marcel Gautherot, destacando os romeiros na gruta, os aguadeiros carregando água do rio em jumentos e cenas de devoção popular. Conforme a Regra 3.4, a imagem não é reproduzida sem licença escrita da Fundação Pierre Verger.",
       "citacaoOriginal": "",
-      "original": "Fundação Pierre Verger (Salvador, BA) — Link externo: https://www.pierreverger.org/",
+      "original": "Fundação Pierre Verger (Salvador, BA) — Link externo: https://pierreverger.org/fototeca/",
       "fontes": [
         "Cassimiro, Roberto. 'Registros fotográficos históricos do Santuário de Bom Jesus da Lapa' (2019)."
       ]

@@ -788,6 +788,11 @@
             html += '      <h3 class="font-serif-museu text-lg font-bold text-[#1d3b53]">' + esc(b.subtitulo) + '</h3>';
             html += '      <p class="text-sm text-[#2b2620] mt-2 leading-relaxed">' + esc(b.texto) + '</p>';
             if (b.citacaoCurta) html += '      <blockquote class="mt-3 p-3 rounded bg-[#f3ead8] border-l-4 border-[#a86f25] text-sm italic text-[#2b2620]">' + esc(b.citacaoCurta) + '</blockquote>';
+            (b.links || []).forEach(function (g) {
+              html += '      <h4 class="mt-4 text-sm font-bold text-[#1d3b53]">' + esc(g.grupo) + '</h4><div class="mt-2 flex flex-wrap gap-2">';
+              g.itens.forEach(function (l) { html += '<a href="' + esc(l.url) + '" target="_blank" rel="noopener" class="px-3 py-2.5 rounded bg-[#1d3b53] text-white text-sm font-semibold hover:bg-[#a86f25] transition">' + esc(l.rotulo) + ' ↗</a>'; });
+              html += '</div>';
+            });
             if (b.fonte) html += '      <p class="mt-3 text-xs text-[#5a5248]"><strong>Fonte:</strong> ' + esc(b.fonte) + (b.link ? ' <a href="' + esc(b.link) + '" target="_blank" rel="noopener" class="underline text-[#a86f25] inline-block py-2">Abrir ↗</a>' : '') + '</p>';
             html += '    </div>';
           }
