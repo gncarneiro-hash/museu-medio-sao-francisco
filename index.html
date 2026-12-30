@@ -99,29 +99,32 @@
         </a>
 
         <!-- Navegação Principal Desktop (8 seções da Regra 4) -->
-        <nav aria-label="Menu principal" class="hidden xl:flex items-center gap-1 text-sm font-medium text-[#2b2620]">
-          <button type="button" data-nav="museu" onclick="navigateTo('museu')" class="nav-btn-active px-3 py-1.5 rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
+        <nav aria-label="Menu principal" class="hidden xl:flex items-center gap-0.5 text-[13px] font-medium text-[#2b2620]">
+          <button type="button" data-nav="museu" onclick="navigateTo('museu')" class="nav-btn-active px-2 py-1.5 whitespace-nowrap rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
             O Museu
           </button>
-          <button type="button" data-nav="salas" onclick="navigateTo('salas')" class="px-3 py-1.5 rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
+          <button type="button" data-nav="salas" onclick="navigateTo('salas')" class="px-2 py-1.5 whitespace-nowrap rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
             Salas (1–19)
           </button>
-          <button type="button" data-nav="acervo" onclick="navigateTo('acervo')" class="px-3 py-1.5 rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
+          <button type="button" data-nav="acervo" onclick="navigateTo('acervo')" class="px-2 py-1.5 whitespace-nowrap rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
             Acervo &amp; Titulares
           </button>
-          <button type="button" data-nav="cidades" onclick="navigateTo('cidades')" class="px-3 py-1.5 rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
+          <button type="button" data-nav="fotografias" onclick="navigateTo('fotografias')" class="px-2 py-1.5 whitespace-nowrap rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
+            Fotografias
+          </button>
+          <button type="button" data-nav="cidades" onclick="navigateTo('cidades')" class="px-2 py-1.5 whitespace-nowrap rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
             Cidades do Rio
           </button>
-          <button type="button" data-nav="linha-do-tempo" onclick="navigateTo('linha-do-tempo')" class="px-3 py-1.5 rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
+          <button type="button" data-nav="linha-do-tempo" onclick="navigateTo('linha-do-tempo')" class="px-2 py-1.5 whitespace-nowrap rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
             Linha do Tempo
           </button>
-          <button type="button" data-nav="mapa" onclick="navigateTo('mapa')" class="px-3 py-1.5 rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
+          <button type="button" data-nav="mapa" onclick="navigateTo('mapa')" class="px-2 py-1.5 whitespace-nowrap rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
             Mapa
           </button>
-          <button type="button" data-nav="pesquisa" onclick="navigateTo('pesquisa')" class="px-3 py-1.5 rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
+          <button type="button" data-nav="pesquisa" onclick="navigateTo('pesquisa')" class="px-2 py-1.5 whitespace-nowrap rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
             Pesquisa
           </button>
-          <button type="button" data-nav="participe" onclick="navigateTo('participe')" class="px-3 py-1.5 rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
+          <button type="button" data-nav="participe" onclick="navigateTo('participe')" class="px-2 py-1.5 whitespace-nowrap rounded-md hover:bg-[#f3ead8] transition cursor-pointer">
             Participe
           </button>
         </nav>
@@ -135,7 +138,7 @@
             aria-label="Buscar no acervo, titulares, salas e cidades"
           >
             <span>🔍</span>
-            <span class="hidden sm:inline">Buscar no acervo...</span>
+            <span class="hidden sm:inline">Buscar</span>
           </button>
         </div>
       </div>
@@ -145,6 +148,7 @@
         <button type="button" data-nav="museu" onclick="navigateTo('museu')" class="nav-btn-active px-3 py-1.5 rounded-md whitespace-nowrap cursor-pointer">O Museu</button>
         <button type="button" data-nav="salas" onclick="navigateTo('salas')" class="px-3 py-1.5 rounded-md bg-[#f3ead8] whitespace-nowrap cursor-pointer">Salas (1–19)</button>
         <button type="button" data-nav="acervo" onclick="navigateTo('acervo')" class="px-3 py-1.5 rounded-md bg-[#f3ead8] whitespace-nowrap cursor-pointer">Acervo &amp; Titulares</button>
+        <button type="button" data-nav="fotografias" onclick="navigateTo('fotografias')" class="px-3 py-1.5 rounded-md bg-[#f3ead8] whitespace-nowrap cursor-pointer">Fotografias</button>
         <button type="button" data-nav="cidades" onclick="navigateTo('cidades')" class="px-3 py-1.5 rounded-md bg-[#f3ead8] whitespace-nowrap cursor-pointer">Cidades do Rio</button>
         <button type="button" data-nav="linha-do-tempo" onclick="navigateTo('linha-do-tempo')" class="px-3 py-1.5 rounded-md bg-[#f3ead8] whitespace-nowrap cursor-pointer">Linha do Tempo</button>
         <button type="button" data-nav="mapa" onclick="navigateTo('mapa')" class="px-3 py-1.5 rounded-md bg-[#f3ead8] whitespace-nowrap cursor-pointer">Mapa</button>
@@ -159,6 +163,7 @@
     <section id="view-museu" class="view-section"></section>
     <section id="view-salas" class="view-section hidden"></section>
     <section id="view-acervo" class="view-section hidden"></section>
+    <section id="view-fotografias" class="view-section hidden"></section>
     <section id="view-cidades" class="view-section hidden"></section>
     <section id="view-linha-do-tempo" class="view-section hidden"></section>
     <section id="view-mapa" class="view-section hidden"></section>

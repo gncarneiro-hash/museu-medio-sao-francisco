@@ -37,6 +37,7 @@ Menu principal (v1):
 - **O Museu**: apresentação, missão, as salas, equipe e apoiadores, como apoiar.
 - **Salas**: uma página por sala temática (ver lista na seção 7).
 - **Acervo**: busca e navegação por itens; páginas por **titular** (pessoa ou instituição autora de um conjunto: Burton, Halfeld, Theodoro Sampaio, Riedel, Wells, Spix e Martius, Gautherot, Mestre Guarany…).
+- **Fotografias**: fotógrafos antigos e atuais do vale, com imagens ou referência ao acervo que as guarda.
 - **Cidades do rio**: uma página por cidade, de Pirapora a Juazeiro/Petrolina, com o que cada autor escreveu sobre ela.
 - **Linha do tempo**: eventos datados, filtráveis por tema.
 - **Mapa**: cidades, itens e rotas de viajantes sobre o rio.

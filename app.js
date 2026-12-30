@@ -846,7 +846,7 @@
       });
       if (salaItems.length > 0) {
         html += '  <div class="mt-6 pt-5 border-t border-[#dccdb4]">';
-        html += '    <h3 class="font-serif-museu text-base font-bold text-[#1d3b53]">Obras e Registros Históricos do Acervo nesta Sala</h3>';
+        html += '    <h3 class="font-serif-museu text-base font-bold text-[#1d3b53]">Obras, Fotografias e Registros do Acervo nesta Sala</h3>';
         html += '    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-3">';
         salaItems.forEach(function (it) {
           html += '      <figure class="bg-white rounded-lg overflow-hidden border border-[#dccdb4] flex flex-col justify-between">';
@@ -1878,11 +1878,66 @@
   // ========================================================================
   // Navigation & Global Actions
   // ========================================================================
+  // ========================================================================
+  // View: FOTOGRAFIAS (fotógrafos antigos e atuais)
+  // ========================================================================
+  function renderViewFotografias() {
+    var el = document.getElementById("view-fotografias");
+    var F = EXTRAS.fotografia;
+    if (!el || !F) return;
+    var acervo = EXTRAS.acervo || [];
+    var grupo = function (g) {
+      var fotos = (g.itens || []).map(function (id) { return acervo.find(function (x) { return x.id === id; }); }).filter(function (x) { return x && x.exibir_imagem && x.arquivo; });
+      var h = '<article class="mt-8 pt-6 border-t border-[#dccdb4]">';
+      h += '<h3 class="font-serif-museu text-2xl font-bold text-[#1d3b53]">' + esc(g.nome) + '</h3>';
+      h += '<p class="text-sm font-bold text-[#a86f25] mt-0.5">' + esc(g.data) + '</p>';
+      h += '<p class="text-base text-[#2b2620] mt-2 leading-relaxed max-w-3xl">' + esc(g.texto) + '</p>';
+      if (g.guarda) h += '<p class="text-sm text-[#5a5248] mt-2"><strong>Onde estão as fotografias:</strong> ' + esc(g.guarda) + '</p>';
+      if (g.links) {
+        h += '<div class="mt-3 flex flex-wrap gap-2">';
+        g.links.forEach(function (l) { h += '<a href="' + esc(l.url) + '" target="_blank" rel="noopener" class="px-3 py-2.5 rounded bg-[#1d3b53] text-white text-sm font-semibold hover:bg-[#a86f25] transition">' + esc(l.rotulo) + ' ↗</a>'; });
+        h += '</div>';
+      }
+      if (fotos.length) {
+        h += '<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">';
+        fotos.forEach(function (it) {
+          h += '<figure class="bg-white rounded-lg overflow-hidden border border-[#dccdb4]">';
+          h += '<button type="button" onclick="openFoto(\'' + it.id + '\')" class="block w-full text-left cursor-pointer group">';
+          h += '<img src="' + esc(it.miniatura || it.arquivo) + '" alt="' + esc(it.titulo + ". " + it.descricao) + '" class="w-full h-60 object-cover group-hover:opacity-90 transition" loading="lazy" />';
+          h += '<span class="block px-3 pt-3 text-sm font-bold text-[#1d3b53] group-hover:text-[#a86f25]">' + esc(it.titulo) + '</span></button>';
+          h += '<figcaption class="px-3 pb-3 pt-1 text-xs text-[#5a5248]">' + esc(it.ano) + ' · ' + esc(it.local) + '<span class="block mt-1">Crédito: ' + esc(it.credito) + '</span>';
+          h += '<button type="button" onclick="openSala(' + it.sala + ')" class="mt-1 py-2 underline text-[#a86f25] font-semibold cursor-pointer">Ver na Sala ' + it.sala + '</button></figcaption></figure>';
+        });
+        h += '</div>';
+      }
+      if (g.titularId) h += '<button type="button" onclick="openTitular(\'' + g.titularId + '\')" class="mt-3 py-2 text-sm underline text-[#a86f25] font-semibold cursor-pointer">Biografia e fontes</button>';
+      return h + '</article>';
+    };
+    var html = '<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-10">';
+    html += '<h1 class="font-serif-museu text-3xl sm:text-4xl font-bold text-[#1d3b53]">Fotografias do Médio São Francisco</h1>';
+    html += '<p class="text-base text-[#2b2620] mt-3 leading-relaxed max-w-3xl">' + esc(F.intro) + '</p>';
+    html += '<div class="mt-4 flex flex-wrap gap-2"><button type="button" onclick="document.getElementById(\'fotos-ontem\').scrollIntoView({behavior:\'smooth\'})" class="px-4 py-2.5 rounded bg-[#1d3b53] text-white text-sm font-semibold cursor-pointer">Fotógrafos antigos</button>';
+    html += '<button type="button" onclick="document.getElementById(\'fotos-hoje\').scrollIntoView({behavior:\'smooth\'})" class="px-4 py-2.5 rounded bg-[#a86f25] text-white text-sm font-semibold cursor-pointer">Fotógrafos de hoje</button></div>';
+    html += '<section id="fotos-ontem" class="mt-10" style="scroll-margin-top:9rem"><h2 class="font-serif-museu text-3xl font-bold text-[#a86f25]">Fotógrafos antigos</h2>' + F.ontem.map(grupo).join("") + '</section>';
+    html += '<section id="fotos-hoje" class="mt-14" style="scroll-margin-top:9rem"><h2 class="font-serif-museu text-3xl font-bold text-[#a86f25]">Fotógrafos de hoje</h2>' + F.hoje.map(grupo).join("") + '</section>';
+    el.innerHTML = html + '</div>';
+  }
+
+  // Visualizador da seção Fotografias: as setas percorrem só as fotos dela
+  window.openFoto = function (id) {
+    openLightboxById(id);
+    var ids = [];
+    EXTRAS.fotografia.ontem.concat(EXTRAS.fotografia.hoje).forEach(function (g) { ids = ids.concat(g.itens || []); });
+    STATE.lightboxList = ids.map(function (i) { return (EXTRAS.acervo || []).find(function (x) { return x.id === i; }); }).filter(function (x) { return x && x.exibir_imagem; });
+    STATE.lightboxIndex = STATE.lightboxList.findIndex(function (x) { return x.id === id; });
+    updateLightboxDOM();
+  };
+
   function navigateTo(viewName) {
     STATE.currentView = viewName;
     document.body.classList.toggle("is-home", viewName === "museu");
     if (window.__capaTopo) window.__capaTopo();
-    var views = ["museu", "salas", "acervo", "cidades", "linha-do-tempo", "mapa", "pesquisa", "participe"];
+    var views = ["museu", "salas", "acervo", "fotografias", "cidades", "linha-do-tempo", "mapa", "pesquisa", "participe"];
     views.forEach(function (v) {
       var sec = document.getElementById("view-" + v);
       if (sec) {
@@ -1905,6 +1960,7 @@
     if (viewName === "museu") renderViewMuseu();
     if (viewName === "salas") renderViewSalas();
     if (viewName === "acervo") renderViewAcervo();
+    if (viewName === "fotografias") renderViewFotografias();
     if (viewName === "cidades") renderViewCidades();
     if (viewName === "linha-do-tempo") renderViewLinhaDoTempo();
     if (viewName === "mapa") renderViewMapa();
